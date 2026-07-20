@@ -1,0 +1,20 @@
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-tier-strongly-recommended: #22c55e;   /* green */
+  --color-tier-recommended: #86efac;            /* light green */
+  --color-tier-inconsistent: #eab308;           /* yellow */
+  --color-tier-risky: #f97316;                  /* orange */
+  --color-tier-unrecommended: #ef4444;          /* red */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  line-height: 1.5;
+}

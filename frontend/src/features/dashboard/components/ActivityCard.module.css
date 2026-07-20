@@ -1,0 +1,104 @@
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.cardSelected {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.3);
+}
+
+.activityName {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.scoreRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.scoreValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  min-width: 36px;
+}
+
+.barTrack {
+  flex: 1;
+  height: 6px;
+  background: #334155;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.4s ease;
+}
+
+/* Badge colours driven by data-color attribute → maps to CSS variables */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  width: fit-content;
+}
+
+.badge[data-color="green"] {
+  background: color-mix(in srgb, var(--color-tier-strongly-recommended) 18%, transparent);
+  color: var(--color-tier-strongly-recommended);
+  border: 1px solid color-mix(in srgb, var(--color-tier-strongly-recommended) 35%, transparent);
+}
+
+.badge[data-color="lightgreen"] {
+  background: color-mix(in srgb, var(--color-tier-recommended) 18%, transparent);
+  color: var(--color-tier-recommended);
+  border: 1px solid color-mix(in srgb, var(--color-tier-recommended) 35%, transparent);
+}
+
+.badge[data-color="yellow"] {
+  background: color-mix(in srgb, var(--color-tier-inconsistent) 18%, transparent);
+  color: var(--color-tier-inconsistent);
+  border: 1px solid color-mix(in srgb, var(--color-tier-inconsistent) 35%, transparent);
+}
+
+.badge[data-color="orange"] {
+  background: color-mix(in srgb, var(--color-tier-risky) 18%, transparent);
+  color: var(--color-tier-risky);
+  border: 1px solid color-mix(in srgb, var(--color-tier-risky) 35%, transparent);
+}
+
+.badge[data-color="red"] {
+  background: color-mix(in srgb, var(--color-tier-unrecommended) 18%, transparent);
+  color: var(--color-tier-unrecommended);
+  border: 1px solid color-mix(in srgb, var(--color-tier-unrecommended) 35%, transparent);
+}
+
+/* Bar fill colours, same mapping */
+.barFill[data-color="green"]      { background: var(--color-tier-strongly-recommended); }
+.barFill[data-color="lightgreen"] { background: var(--color-tier-recommended); }
+.barFill[data-color="yellow"]     { background: var(--color-tier-inconsistent); }
+.barFill[data-color="orange"]     { background: var(--color-tier-risky); }
+.barFill[data-color="red"]        { background: var(--color-tier-unrecommended); }

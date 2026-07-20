@@ -1,0 +1,7 @@
+{
+  "name": "@weather-activity/shared",
+  "version": "1.0.0",
+  "description": "Shared types for weather-based activity",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}
